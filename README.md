@@ -30,8 +30,8 @@
 <table>
   <tr>
     <td width="50%">
-      <a href="https://github.com/yashtomarrr/Yusra">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=yashtomarrr&repo=Yusra&bg_color=171514&title_color=D97757&icon_color=10B981&text_color=E5DFD5&border_color=3B3732&border_radius=2" alt="Yusra" />
+      <a href="https://github.com/yashtomarrr/datesheet">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=yashtomarrr&repo=datesheet&bg_color=171514&title_color=D97757&icon_color=10B981&text_color=E5DFD5&border_color=3B3732&border_radius=2" alt="datesheet" />
       </a>
     </td>
     <td width="50%">
