@@ -1,44 +1,41 @@
-<svg width="900" height="156" viewBox="0 0 900 156" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="162" viewBox="0 0 900 162" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
     .kicker { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10px; font-weight: 700; letter-spacing: 1.5px; }
-    .heading { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 16px; font-weight: 700; fill: #F8FAFC; }
-    .body { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12.5px; fill: #94A3B8; }
+    .heading { font-family: Georgia, 'Times New Roman', serif; font-size: 17px; font-weight: 700; fill: #F5F0E8; }
+    .body { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12.5px; fill: #A8A095; }
     .p1 { animation: blink 2.2s ease-in-out infinite; }
     .p2 { animation: blink 2.2s ease-in-out infinite 0.7s; }
     .p3 { animation: blink 2.2s ease-in-out infinite 1.4s; }
-    @keyframes blink {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.25; }
-    }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
   </style>
 
-  <!-- Card 1 -->
-  <rect x="1" y="4" width="286" height="148" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
-  <rect x="1" y="4" width="286" height="3" rx="1.5" fill="#22D3EE"/>
-  <circle cx="24" cy="30" r="4" fill="#22D3EE" class="p1"/>
-  <text x="36" y="34" class="kicker" fill="#22D3EE">SYSTEMS</text>
-  <text x="20" y="66" class="heading">AI Agents &amp; Workflows</text>
-  <text x="20" y="92" class="body">Multi-step automation, tool-calling</text>
-  <text x="20" y="111" class="body">pipelines, and practical LLM apps</text>
-  <text x="20" y="130" class="body">built for real daily leverage.</text>
+  <!-- Card 1: Claude -->
+  <rect x="1" y="4" width="286" height="154" rx="14" fill="#1C1B19" stroke="#2E2B27" stroke-width="1.5"/>
+  <rect x="1" y="4" width="286" height="3" rx="1.5" fill="#D97757"/>
+  <circle cx="24" cy="31" r="4" fill="#D97757" class="p1"/>
+  <text x="36" y="35" class="kicker" fill="#D97757">CLAUDE · REASONING</text>
+  <text x="20" y="68" class="heading">AI Workflows &amp; Systems</text>
+  <text x="20" y="95" class="body">Deep architecture, structured</text>
+  <text x="20" y="114" class="body">prompting, and reliable LLM</text>
+  <text x="20" y="133" class="body">pipelines for daily leverage.</text>
 
-  <!-- Card 2 -->
-  <rect x="307" y="4" width="286" height="148" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
-  <rect x="307" y="4" width="286" height="3" rx="1.5" fill="#6366F1"/>
-  <circle cx="330" cy="30" r="4" fill="#6366F1" class="p2"/>
-  <text x="342" y="34" class="kicker" fill="#818CF8">SHIPPING</text>
-  <text x="326" y="66" class="heading">Applied AI Products</text>
-  <text x="326" y="92" class="body">Fast iteration from raw concept to</text>
-  <text x="326" y="111" class="body">clean, responsive web apps in</text>
-  <text x="326" y="130" class="body">TypeScript, Python &amp; modern web.</text>
+  <!-- Card 2: Codex -->
+  <rect x="307" y="4" width="286" height="154" rx="14" fill="#1C1B19" stroke="#2E2B27" stroke-width="1.5"/>
+  <rect x="307" y="4" width="286" height="3" rx="1.5" fill="#10B981"/>
+  <circle cx="330" cy="31" r="4" fill="#10B981" class="p2"/>
+  <text x="342" y="35" class="kicker" fill="#34D399">CODEX · EXECUTION</text>
+  <text x="326" y="68" class="heading">Rapid Code &amp; Shipping</text>
+  <text x="326" y="95" class="body">Turning raw concepts into clean</text>
+  <text x="326" y="114" class="body">TypeScript, Python &amp; web apps</text>
+  <text x="326" y="133" class="body">at autonomous engineering speed.</text>
 
-  <!-- Card 3 -->
-  <rect x="613" y="4" width="286" height="148" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
-  <rect x="613" y="4" width="286" height="3" rx="1.5" fill="#F59E0B"/>
-  <circle cx="636" cy="30" r="4" fill="#F59E0B" class="p3"/>
-  <text x="648" y="34" class="kicker" fill="#FBBF24">CREATOR</text>
-  <text x="632" y="66" class="heading">3D Web &amp; @aiwithtomar</text>
-  <text x="632" y="92" class="body">Interactive browser 3D, experiments,</text>
-  <text x="632" y="111" class="body">and transparent build breakdowns</text>
-  <text x="632" y="130" class="body">shared with fellow builders.</text>
+  <!-- Card 3: Antigravity -->
+  <rect x="613" y="4" width="286" height="154" rx="14" fill="#1C1B19" stroke="#2E2B27" stroke-width="1.5"/>
+  <rect x="613" y="4" width="286" height="3" rx="1.5" fill="#8B5CF6"/>
+  <circle cx="636" cy="31" r="4" fill="#8B5CF6" class="p3"/>
+  <text x="648" y="35" class="kicker" fill="#C4B5FD">ANTIGRAVITY · AGENTS</text>
+  <text x="632" y="68" class="heading">Agentic Builds &amp; Demos</text>
+  <text x="632" y="95" class="body">Multi-agent orchestration, 3D</text>
+  <text x="632" y="114" class="body">interactive web &amp; build-in-public</text>
+  <text x="632" y="133" class="body">breakdowns as @aiwithtomar.</text>
 </svg>
