@@ -1,18 +1,20 @@
 <svg width="900" height="20" viewBox="0 0 900 20" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="pulseLine" x1="0" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#22D3EE" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    <linearGradient id="triPulse" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D97757" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#D97757" stop-opacity="1"/>
+      <stop offset="55%" stop-color="#10B981" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#8B5CF6" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <style>
-    .sweep { animation: moveSweep 3.8s ease-in-out infinite; }
+    .sweep { animation: moveSweep 4s ease-in-out infinite; }
     @keyframes moveSweep {
-      0% { transform: translateX(-180px); }
+      0% { transform: translateX(-220px); }
       100% { transform: translateX(920px); }
     }
   </style>
-  <line x1="0" y1="10" x2="900" y2="10" stroke="#1E293B" stroke-width="1"/>
-  <rect x="0" y="9" width="180" height="2" fill="url(#pulseLine)" class="sweep"/>
+  <line x1="0" y1="10" x2="900" y2="10" stroke="#2E2B27" stroke-width="1"/>
+  <rect x="0" y="9" width="220" height="2" fill="url(#triPulse)" class="sweep"/>
 </svg>
