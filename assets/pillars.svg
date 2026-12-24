@@ -1,41 +1,57 @@
-<svg width="900" height="162" viewBox="0 0 900 162" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="168" viewBox="0 0 900 168" fill="none" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
   <style>
-    .kicker { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10px; font-weight: 700; letter-spacing: 1.5px; }
-    .heading { font-family: Georgia, 'Times New Roman', serif; font-size: 17px; font-weight: 700; fill: #F5F0E8; }
-    .body { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12.5px; fill: #A8A095; }
-    .p1 { animation: blink 2.2s ease-in-out infinite; }
-    .p2 { animation: blink 2.2s ease-in-out infinite 0.7s; }
-    .p3 { animation: blink 2.2s ease-in-out infinite 1.4s; }
+    .slot-tag { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10px; font-weight: 700; letter-spacing: 1.2px; }
+    .lv { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10px; font-weight: 800; fill: #84CC16; }
+    .title { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 15px; font-weight: 800; fill: #F5F0E8; }
+    .desc { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12.5px; fill: #A8A095; }
+    .p1 { animation: blink 1.8s steps(2) infinite; }
+    .p2 { animation: blink 1.8s steps(2) infinite 0.6s; }
+    .p3 { animation: blink 1.8s steps(2) infinite 1.2s; }
     @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
   </style>
 
-  <!-- Card 1: Claude -->
-  <rect x="1" y="4" width="286" height="154" rx="14" fill="#1C1B19" stroke="#2E2B27" stroke-width="1.5"/>
-  <rect x="1" y="4" width="286" height="3" rx="1.5" fill="#D97757"/>
-  <circle cx="24" cy="31" r="4" fill="#D97757" class="p1"/>
-  <text x="36" y="35" class="kicker" fill="#D97757">CLAUDE · REASONING</text>
-  <text x="20" y="68" class="heading">AI Workflows &amp; Systems</text>
-  <text x="20" y="95" class="body">Deep architecture, structured</text>
-  <text x="20" y="114" class="body">prompting, and reliable LLM</text>
-  <text x="20" y="133" class="body">pipelines for daily leverage.</text>
+  <!-- Slot 01: Claude (Redstone / Terracotta) -->
+  <rect x="0" y="2" width="288" height="164" fill="#0B0A09"/>
+  <rect x="3" y="5" width="282" height="158" fill="#3B3732"/>
+  <rect x="6" y="8" width="276" height="152" fill="#171514"/>
+  <rect x="6" y="8" width="276" height="4" fill="#D97757"/>
+  <!-- Pixel Icon -->
+  <rect x="20" y="24" width="16" height="16" fill="#D97757"/>
+  <rect x="24" y="28" width="8" height="8" fill="#FDE68A" class="p1"/>
+  <text x="44" y="36" class="slot-tag" fill="#D97757">SLOT 01 · CLAUDE</text>
+  <text x="220" y="36" class="lv">LV. MAX</text>
+  <text x="20" y="72" class="title">Reasoning &amp; Systems</text>
+  <text x="20" y="98" class="desc">Deep architecture, structured</text>
+  <text x="20" y="117" class="desc">prompting &amp; reliable LLM</text>
+  <text x="20" y="136" class="desc">workflows built for leverage.</text>
 
-  <!-- Card 2: Codex -->
-  <rect x="307" y="4" width="286" height="154" rx="14" fill="#1C1B19" stroke="#2E2B27" stroke-width="1.5"/>
-  <rect x="307" y="4" width="286" height="3" rx="1.5" fill="#10B981"/>
-  <circle cx="330" cy="31" r="4" fill="#10B981" class="p2"/>
-  <text x="342" y="35" class="kicker" fill="#34D399">CODEX · EXECUTION</text>
-  <text x="326" y="68" class="heading">Rapid Code &amp; Shipping</text>
-  <text x="326" y="95" class="body">Turning raw concepts into clean</text>
-  <text x="326" y="114" class="body">TypeScript, Python &amp; web apps</text>
-  <text x="326" y="133" class="body">at autonomous engineering speed.</text>
+  <!-- Slot 02: Codex (Emerald Ore) -->
+  <rect x="306" y="2" width="288" height="164" fill="#0B0A09"/>
+  <rect x="309" y="5" width="282" height="158" fill="#3B3732"/>
+  <rect x="312" y="8" width="276" height="152" fill="#171514"/>
+  <rect x="312" y="8" width="276" height="4" fill="#10B981"/>
+  <!-- Pixel Icon -->
+  <rect x="326" y="24" width="16" height="16" fill="#10B981"/>
+  <rect x="330" y="28" width="8" height="8" fill="#A7F3D0" class="p2"/>
+  <text x="350" y="36" class="slot-tag" fill="#34D399">SLOT 02 · CODEX</text>
+  <text x="526" y="36" class="lv">LV. MAX</text>
+  <text x="326" y="72" class="title">Autonomous Coding</text>
+  <text x="326" y="98" class="desc">Crafting TypeScript, Python</text>
+  <text x="326" y="117" class="desc">&amp; full-stack apps from raw</text>
+  <text x="326" y="136" class="desc">idea to shipped product fast.</text>
 
-  <!-- Card 3: Antigravity -->
-  <rect x="613" y="4" width="286" height="154" rx="14" fill="#1C1B19" stroke="#2E2B27" stroke-width="1.5"/>
-  <rect x="613" y="4" width="286" height="3" rx="1.5" fill="#8B5CF6"/>
-  <circle cx="636" cy="31" r="4" fill="#8B5CF6" class="p3"/>
-  <text x="648" y="35" class="kicker" fill="#C4B5FD">ANTIGRAVITY · AGENTS</text>
-  <text x="632" y="68" class="heading">Agentic Builds &amp; Demos</text>
-  <text x="632" y="95" class="body">Multi-agent orchestration, 3D</text>
-  <text x="632" y="114" class="body">interactive web &amp; build-in-public</text>
-  <text x="632" y="133" class="body">breakdowns as @aiwithtomar.</text>
+  <!-- Slot 03: Antigravity (Ender / Amethyst) -->
+  <rect x="612" y="2" width="288" height="164" fill="#0B0A09"/>
+  <rect x="615" y="5" width="282" height="158" fill="#3B3732"/>
+  <rect x="618" y="8" width="276" height="152" fill="#171514"/>
+  <rect x="618" y="8" width="276" height="4" fill="#8B5CF6"/>
+  <!-- Pixel Icon -->
+  <rect x="632" y="24" width="16" height="16" fill="#8B5CF6"/>
+  <rect x="636" y="28" width="8" height="8" fill="#38BDF8" class="p3"/>
+  <text x="656" y="36" class="slot-tag" fill="#C4B5FD">SLOT 03 · ANTIGRAVITY</text>
+  <text x="832" y="36" class="lv">LV. MAX</text>
+  <text x="632" y="72" class="title">Agentic Worlds</text>
+  <text x="632" y="98" class="desc">Multi-agent orchestration,</text>
+  <text x="632" y="117" class="desc">3D web builds &amp; creator</text>
+  <text x="632" y="136" class="desc">breakdowns as @aiwithtomar.</text>
 </svg>
