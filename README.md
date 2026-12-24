@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0891B2&height=190&section=header&text=Yash%20Tomar&fontSize=56&fontColor=F8FAFC&fontAlignY=38&desc=AI%20Builder%20%26%20Creator%20%E2%80%A2%20%40aiwithtomar&descSize=20&descColor=CBD5E1&descAlignY=62" alt="Yash Tomar — AI Builder & Creator (@aiwithtomar)" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0891B2&height=190&section=header&text=Yash%20Tomar&fontSize=56&fontColor=F8FAFC&fontAlignY=38&desc=AI%20Builder%20and%20Creator%20-%20aiwithtomar&descSize=20&descColor=CBD5E1&descAlignY=62" alt="Yash Tomar — AI Builder & Creator (@aiwithtomar)" />
 
 <!-- Dynamic Typing Tagline -->
 <a href="https://github.com/yashtomarrr">
