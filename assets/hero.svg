@@ -1,120 +1,130 @@
-<svg width="900" height="260" viewBox="0 0 900 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="276" viewBox="0 0 900 276" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="260" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B0F19"/>
-      <stop offset="55%" stop-color="#0F172A"/>
-      <stop offset="100%" stop-color="#111827"/>
+    <linearGradient id="warmBg" x1="0" y1="0" x2="900" y2="276" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141312"/>
+      <stop offset="55%" stop-color="#191715"/>
+      <stop offset="100%" stop-color="#16151A"/>
     </linearGradient>
-    <radialGradient id="cyanGlow" cx="78%" cy="48%" r="38%">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    <radialGradient id="claudeGlow" cx="18%" cy="22%" r="42%">
+      <stop offset="0%" stop-color="#D97757" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#D97757" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="indigoGlow" cx="62%" cy="30%" r="35%">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    <radialGradient id="antigravGlow" cx="80%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="accentLine" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
-      <stop offset="35%" stop-color="#22D3EE" stop-opacity="0.9"/>
-      <stop offset="65%" stop-color="#6366F1" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    <radialGradient id="codexGlow" cx="72%" cy="76%" r="30%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="triSweep" x1="0" y1="0" x2="280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D97757" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#D97757" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#10B981" stop-opacity="0.95"/>
+      <stop offset="82%" stop-color="#8B5CF6" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
     </linearGradient>
-    <pattern id="microGrid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.55"/>
+    <pattern id="dotMatrix" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#3A352F" fill-opacity="0.65"/>
     </pattern>
   </defs>
 
   <style>
-    .title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 800; font-size: 46px; fill: #F8FAFC; letter-spacing: -1.2px; }
-    .handle { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace; font-weight: 700; font-size: 16px; fill: #22D3EE; letter-spacing: 0.5px; }
-    .role { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 500; font-size: 16px; fill: #CBD5E1; }
-    .sub { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 400; font-size: 14px; fill: #94A3B8; }
-    .pill-txt { font-family: 'JetBrains Mono', ui-monospace, monospace; font-weight: 600; font-size: 11px; fill: #FDE68A; letter-spacing: 1.6px; }
-    .meta { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10px; fill: #475569; letter-spacing: 1.2px; }
+    .meta { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace; font-size: 10px; font-weight: 600; fill: #78716C; letter-spacing: 1.4px; }
+    .pill { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10.5px; font-weight: 600; fill: #F5E6DC; letter-spacing: 1.4px; }
+    .title { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; font-size: 46px; fill: #F5F0E8; letter-spacing: -0.5px; }
+    .handle { font-family: 'JetBrains Mono', ui-monospace, monospace; font-weight: 700; font-size: 15px; fill: #D97757; }
+    .role { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 500; font-size: 15px; fill: #D6CFC4; }
+    .sub { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13.5px; fill: #A8A095; }
+    .chip-txt { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10.5px; font-weight: 600; letter-spacing: 0.8px; }
+    .core-txt { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; font-weight: 700; fill: #F5F0E8; letter-spacing: 1px; }
 
-    .flow { stroke-dasharray: 6 10; animation: dashFlow 2.6s linear infinite; }
-    .flow-slow { stroke-dasharray: 4 12; animation: dashFlow 4.2s linear infinite reverse; }
-    .pulse-dot { animation: dotPulse 2s ease-in-out infinite; }
-    .ring-1 { transform-origin: 690px 128px; animation: ringExpand 3s ease-out infinite; }
-    .ring-2 { transform-origin: 790px 84px; animation: ringExpand 3.4s ease-out infinite 0.8s; }
-    .ring-3 { transform-origin: 780px 182px; animation: ringExpand 3.8s ease-out infinite 1.5s; }
-    .scan-bar { animation: scanSweep 4.5s ease-in-out infinite; }
+    .orbit-1 { transform-origin: 726px 140px; animation: spinCW 18s linear infinite; }
+    .orbit-2 { transform-origin: 726px 140px; animation: spinCCW 13s linear infinite; }
+    .orbit-3 { transform-origin: 726px 140px; animation: spinCW 9s linear infinite; }
+    .pulse-slow { animation: softPulse 2.4s ease-in-out infinite; }
+    .core-ring { transform-origin: 726px 140px; animation: ringPulse 3.2s ease-out infinite; }
+    .sweep { animation: barSweep 4.6s ease-in-out infinite; }
 
-    @keyframes dashFlow {
-      to { stroke-dashoffset: -64; }
+    @keyframes spinCW { to { transform: rotate(360deg); } }
+    @keyframes spinCCW { to { transform: rotate(-360deg); } }
+    @keyframes softPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes ringPulse {
+      0% { transform: scale(0.85); opacity: 0.75; }
+      100% { transform: scale(2.1); opacity: 0; }
     }
-    @keyframes dotPulse {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.3; }
-    }
-    @keyframes ringExpand {
-      0% { transform: scale(0.8); opacity: 0.85; }
-      100% { transform: scale(2.4); opacity: 0; }
-    }
-    @keyframes scanSweep {
-      0% { transform: translateX(-260px); opacity: 0.2; }
-      50% { opacity: 1; }
-      100% { transform: translateX(920px); opacity: 0.2; }
+    @keyframes barSweep {
+      0% { transform: translateX(-280px); }
+      100% { transform: translateX(920px); }
     }
   </style>
 
   <!-- Base Card -->
-  <rect x="1" y="1" width="898" height="258" rx="16" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="1.5"/>
-  <rect x="1" y="1" width="898" height="258" rx="16" fill="url(#microGrid)"/>
-  <rect x="1" y="1" width="898" height="258" rx="16" fill="url(#cyanGlow)"/>
-  <rect x="1" y="1" width="898" height="258" rx="16" fill="url(#indigoGlow)"/>
+  <rect x="1" y="1" width="898" height="274" rx="16" fill="url(#warmBg)" stroke="#2E2B27" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="274" rx="16" fill="url(#dotMatrix)"/>
+  <rect x="1" y="1" width="898" height="274" rx="16" fill="url(#claudeGlow)"/>
+  <rect x="1" y="1" width="898" height="274" rx="16" fill="url(#antigravGlow)"/>
+  <rect x="1" y="1" width="898" height="274" rx="16" fill="url(#codexGlow)"/>
 
-  <!-- Corner Precision Markers -->
-  <text x="20" y="24" class="meta">+ SYS // AIWITHTOMAR</text>
-  <text x="772" y="24" class="meta">GITHUB PRO // 2026</text>
+  <!-- Top Telemetry Row -->
+  <text x="24" y="26" class="meta">AIWITHTOMAR // MULTI-AGENT WORKBENCH</text>
+  <text x="646" y="26" class="meta">CLAUDE × CODEX × ANTIGRAVITY</text>
 
-  <!-- Live Status Pill -->
-  <rect x="44" y="50" width="218" height="26" rx="13" fill="#1E293B" fill-opacity="0.75" stroke="#334155" stroke-width="1"/>
-  <circle cx="60" cy="63" r="4" fill="#F59E0B" class="pulse-dot"/>
-  <text x="73" y="67" class="pill-txt">BUILDING IN PUBLIC</text>
+  <!-- Live Pill -->
+  <rect x="44" y="48" width="210" height="25" rx="12.5" fill="#231F1D" stroke="#3B342E" stroke-width="1"/>
+  <circle cx="60" cy="60.5" r="3.8" fill="#D97757" class="pulse-slow"/>
+  <text x="72" y="64" class="pill">BUILDING IN PUBLIC</text>
 
-  <!-- Left Editorial Typography -->
-  <text x="44" y="132" class="title">YASH TOMAR</text>
-  <text x="44" y="164" class="handle">@aiwithtomar</text>
-  <text x="176" y="164" class="role">·  AI Builder &amp; Creator</text>
-  <text x="44" y="196" class="sub">Shipping practical AI agents, automation workflows &amp; interactive products.</text>
+  <!-- Editorial Title Block -->
+  <text x="44" y="128" class="title">Yash Tomar</text>
+  <text x="44" y="158" class="handle">@aiwithtomar</text>
+  <text x="166" y="158" class="role">·  AI Builder &amp; Creator</text>
+  <text x="44" y="186" class="sub">Combining deep reasoning, autonomous code execution &amp; agentic orchestration.</text>
 
-  <!-- Right Animated Neural Graph -->
-  <g>
-    <!-- Static subtle edges -->
-    <line x1="600" y1="86" x2="690" y2="128" stroke="#334155" stroke-width="1.2"/>
-    <line x1="600" y1="178" x2="690" y2="128" stroke="#334155" stroke-width="1.2"/>
-    <line x1="690" y1="128" x2="790" y2="84" stroke="#334155" stroke-width="1.2"/>
-    <line x1="690" y1="128" x2="780" y2="182" stroke="#334155" stroke-width="1.2"/>
-    <line x1="790" y1="84" x2="846" y2="134" stroke="#334155" stroke-width="1.2"/>
-    <line x1="780" y1="182" x2="846" y2="134" stroke="#334155" stroke-width="1.2"/>
-    <line x1="600" y1="86" x2="790" y2="84" stroke="#1E293B" stroke-width="1"/>
-    <line x1="600" y1="178" x2="780" y2="182" stroke="#1E293B" stroke-width="1"/>
+  <!-- Engine Chips -->
+  <g transform="translate(44, 210)">
+    <rect x="0" y="0" width="96" height="28" rx="8" fill="#231C19" stroke="#D97757" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="15" cy="14" r="3.5" fill="#D97757" class="pulse-slow"/>
+    <text x="26" y="18" class="chip-txt" fill="#F2B8A2">CLAUDE</text>
 
-    <!-- Animated signal packets -->
-    <line x1="600" y1="86" x2="690" y2="128" stroke="#22D3EE" stroke-width="1.8" class="flow"/>
-    <line x1="690" y1="128" x2="790" y2="84" stroke="#6366F1" stroke-width="1.8" class="flow"/>
-    <line x1="600" y1="178" x2="690" y2="128" stroke="#6366F1" stroke-width="1.6" class="flow-slow"/>
-    <line x1="690" y1="128" x2="780" y2="182" stroke="#22D3EE" stroke-width="1.8" class="flow"/>
-    <line x1="790" y1="84" x2="846" y2="134" stroke="#22D3EE" stroke-width="1.6" class="flow"/>
-    <line x1="780" y1="182" x2="846" y2="134" stroke="#F59E0B" stroke-width="1.5" class="flow-slow"/>
+    <rect x="108" y="0" width="90" height="28" rx="8" fill="#14221D" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="123" cy="14" r="3.5" fill="#10B981" class="pulse-slow"/>
+    <text x="134" y="18" class="chip-txt" fill="#6EE7B7">CODEX</text>
 
-    <!-- Expanding Pulse Rings -->
-    <circle cx="690" cy="128" r="10" stroke="#22D3EE" stroke-width="1.5" fill="none" class="ring-1"/>
-    <circle cx="790" cy="84" r="8" stroke="#6366F1" stroke-width="1.5" fill="none" class="ring-2"/>
-    <circle cx="780" cy="182" r="8" stroke="#F59E0B" stroke-width="1.5" fill="none" class="ring-3"/>
-
-    <!-- Nodes -->
-    <circle cx="600" cy="86" r="5" fill="#0F172A" stroke="#22D3EE" stroke-width="2"/>
-    <circle cx="600" cy="178" r="5" fill="#0F172A" stroke="#6366F1" stroke-width="2"/>
-    <circle cx="690" cy="128" r="9" fill="#0F172A" stroke="#22D3EE" stroke-width="2.5"/>
-    <circle cx="690" cy="128" r="3.5" fill="#22D3EE"/>
-    <circle cx="790" cy="84" r="6" fill="#0F172A" stroke="#6366F1" stroke-width="2"/>
-    <circle cx="780" cy="182" r="6" fill="#0F172A" stroke="#F59E0B" stroke-width="2"/>
-    <circle cx="846" cy="134" r="5" fill="#22D3EE"/>
+    <rect x="210" y="0" width="134" height="28" rx="8" fill="#1B1829" stroke="#8B5CF6" stroke-opacity="0.5" stroke-width="1"/>
+    <circle cx="225" cy="14" r="3.5" fill="#8B5CF6" class="pulse-slow"/>
+    <text x="236" y="18" class="chip-txt" fill="#C4B5FD">ANTIGRAVITY</text>
   </g>
 
-  <!-- Bottom Animated Scanline -->
-  <rect x="0" y="256" width="900" height="3" fill="#1E293B"/>
-  <rect x="0" y="256" width="240" height="3" fill="url(#accentLine)" class="scan-bar"/>
+  <!-- Right Tri-Engine Animated Orbital Core -->
+  <g>
+    <!-- Outer Orbit: Antigravity Violet/Cyan -->
+    <g class="orbit-1">
+      <circle cx="726" cy="140" r="88" stroke="#8B5CF6" stroke-opacity="0.35" stroke-width="1.3" stroke-dasharray="10 8"/>
+      <circle cx="726" cy="52" r="5" fill="#38BDF8"/>
+      <circle cx="814" cy="140" r="4.5" fill="#8B5CF6"/>
+    </g>
+
+    <!-- Middle Orbit: Codex Emerald -->
+    <g class="orbit-2">
+      <circle cx="726" cy="140" r="62" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.4" stroke-dasharray="18 10"/>
+      <circle cx="664" cy="140" r="5" fill="#10B981"/>
+      <circle cx="726" cy="202" r="3.5" fill="#34D399"/>
+    </g>
+
+    <!-- Inner Orbit: Claude Terracotta -->
+    <g class="orbit-3">
+      <circle cx="726" cy="140" r="38" stroke="#D97757" stroke-opacity="0.65" stroke-width="1.6" stroke-dasharray="8 6"/>
+      <circle cx="726" cy="102" r="4.5" fill="#D97757"/>
+    </g>
+
+    <!-- Center Core -->
+    <circle cx="726" cy="140" r="20" stroke="#D97757" stroke-opacity="0.5" stroke-width="1.4" fill="none" class="core-ring"/>
+    <circle cx="726" cy="140" r="20" fill="#1C1B19" stroke="#3A352F" stroke-width="1.5"/>
+    <text x="726" y="145" text-anchor="middle" class="core-txt">AI</text>
+  </g>
+
+  <!-- Bottom Tri-Color Animated Sweep -->
+  <rect x="0" y="272" width="900" height="3" fill="#262320"/>
+  <rect x="0" y="272" width="280" height="3" fill="url(#triSweep)" class="sweep"/>
 </svg>
