@@ -1,0 +1,120 @@
+<svg width="900" height="260" viewBox="0 0 900 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="cyanGlow" cx="78%" cy="48%" r="38%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="indigoGlow" cx="62%" cy="30%" r="35%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#6366F1" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="microGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 800; font-size: 46px; fill: #F8FAFC; letter-spacing: -1.2px; }
+    .handle { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace; font-weight: 700; font-size: 16px; fill: #22D3EE; letter-spacing: 0.5px; }
+    .role { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 500; font-size: 16px; fill: #CBD5E1; }
+    .sub { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 400; font-size: 14px; fill: #94A3B8; }
+    .pill-txt { font-family: 'JetBrains Mono', ui-monospace, monospace; font-weight: 600; font-size: 11px; fill: #FDE68A; letter-spacing: 1.6px; }
+    .meta { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10px; fill: #475569; letter-spacing: 1.2px; }
+
+    .flow { stroke-dasharray: 6 10; animation: dashFlow 2.6s linear infinite; }
+    .flow-slow { stroke-dasharray: 4 12; animation: dashFlow 4.2s linear infinite reverse; }
+    .pulse-dot { animation: dotPulse 2s ease-in-out infinite; }
+    .ring-1 { transform-origin: 690px 128px; animation: ringExpand 3s ease-out infinite; }
+    .ring-2 { transform-origin: 790px 84px; animation: ringExpand 3.4s ease-out infinite 0.8s; }
+    .ring-3 { transform-origin: 780px 182px; animation: ringExpand 3.8s ease-out infinite 1.5s; }
+    .scan-bar { animation: scanSweep 4.5s ease-in-out infinite; }
+
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -64; }
+    }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    @keyframes ringExpand {
+      0% { transform: scale(0.8); opacity: 0.85; }
+      100% { transform: scale(2.4); opacity: 0; }
+    }
+    @keyframes scanSweep {
+      0% { transform: translateX(-260px); opacity: 0.2; }
+      50% { opacity: 1; }
+      100% { transform: translateX(920px); opacity: 0.2; }
+    }
+  </style>
+
+  <!-- Base Card -->
+  <rect x="1" y="1" width="898" height="258" rx="16" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="258" rx="16" fill="url(#microGrid)"/>
+  <rect x="1" y="1" width="898" height="258" rx="16" fill="url(#cyanGlow)"/>
+  <rect x="1" y="1" width="898" height="258" rx="16" fill="url(#indigoGlow)"/>
+
+  <!-- Corner Precision Markers -->
+  <text x="20" y="24" class="meta">+ SYS // AIWITHTOMAR</text>
+  <text x="772" y="24" class="meta">GITHUB PRO // 2026</text>
+
+  <!-- Live Status Pill -->
+  <rect x="44" y="50" width="218" height="26" rx="13" fill="#1E293B" fill-opacity="0.75" stroke="#334155" stroke-width="1"/>
+  <circle cx="60" cy="63" r="4" fill="#F59E0B" class="pulse-dot"/>
+  <text x="73" y="67" class="pill-txt">BUILDING IN PUBLIC</text>
+
+  <!-- Left Editorial Typography -->
+  <text x="44" y="132" class="title">YASH TOMAR</text>
+  <text x="44" y="164" class="handle">@aiwithtomar</text>
+  <text x="176" y="164" class="role">·  AI Builder &amp; Creator</text>
+  <text x="44" y="196" class="sub">Shipping practical AI agents, automation workflows &amp; interactive products.</text>
+
+  <!-- Right Animated Neural Graph -->
+  <g>
+    <!-- Static subtle edges -->
+    <line x1="600" y1="86" x2="690" y2="128" stroke="#334155" stroke-width="1.2"/>
+    <line x1="600" y1="178" x2="690" y2="128" stroke="#334155" stroke-width="1.2"/>
+    <line x1="690" y1="128" x2="790" y2="84" stroke="#334155" stroke-width="1.2"/>
+    <line x1="690" y1="128" x2="780" y2="182" stroke="#334155" stroke-width="1.2"/>
+    <line x1="790" y1="84" x2="846" y2="134" stroke="#334155" stroke-width="1.2"/>
+    <line x1="780" y1="182" x2="846" y2="134" stroke="#334155" stroke-width="1.2"/>
+    <line x1="600" y1="86" x2="790" y2="84" stroke="#1E293B" stroke-width="1"/>
+    <line x1="600" y1="178" x2="780" y2="182" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Animated signal packets -->
+    <line x1="600" y1="86" x2="690" y2="128" stroke="#22D3EE" stroke-width="1.8" class="flow"/>
+    <line x1="690" y1="128" x2="790" y2="84" stroke="#6366F1" stroke-width="1.8" class="flow"/>
+    <line x1="600" y1="178" x2="690" y2="128" stroke="#6366F1" stroke-width="1.6" class="flow-slow"/>
+    <line x1="690" y1="128" x2="780" y2="182" stroke="#22D3EE" stroke-width="1.8" class="flow"/>
+    <line x1="790" y1="84" x2="846" y2="134" stroke="#22D3EE" stroke-width="1.6" class="flow"/>
+    <line x1="780" y1="182" x2="846" y2="134" stroke="#F59E0B" stroke-width="1.5" class="flow-slow"/>
+
+    <!-- Expanding Pulse Rings -->
+    <circle cx="690" cy="128" r="10" stroke="#22D3EE" stroke-width="1.5" fill="none" class="ring-1"/>
+    <circle cx="790" cy="84" r="8" stroke="#6366F1" stroke-width="1.5" fill="none" class="ring-2"/>
+    <circle cx="780" cy="182" r="8" stroke="#F59E0B" stroke-width="1.5" fill="none" class="ring-3"/>
+
+    <!-- Nodes -->
+    <circle cx="600" cy="86" r="5" fill="#0F172A" stroke="#22D3EE" stroke-width="2"/>
+    <circle cx="600" cy="178" r="5" fill="#0F172A" stroke="#6366F1" stroke-width="2"/>
+    <circle cx="690" cy="128" r="9" fill="#0F172A" stroke="#22D3EE" stroke-width="2.5"/>
+    <circle cx="690" cy="128" r="3.5" fill="#22D3EE"/>
+    <circle cx="790" cy="84" r="6" fill="#0F172A" stroke="#6366F1" stroke-width="2"/>
+    <circle cx="780" cy="182" r="6" fill="#0F172A" stroke="#F59E0B" stroke-width="2"/>
+    <circle cx="846" cy="134" r="5" fill="#22D3EE"/>
+  </g>
+
+  <!-- Bottom Animated Scanline -->
+  <rect x="0" y="256" width="900" height="3" fill="#1E293B"/>
+  <rect x="0" y="256" width="240" height="3" fill="url(#accentLine)" class="scan-bar"/>
+</svg>
