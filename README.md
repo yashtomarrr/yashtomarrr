@@ -76,18 +76,16 @@
 
 ### GitHub Activity
 
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yashtomarrr&bg_color=0B0F19&color=94A3B8&line=22D3EE&point=F59E0B&area=true&area_color=6366F1&hide_border=false&custom_title=Contribution%20Telemetry" alt="GitHub Contribution Graph" />
-</div>
-
-<br />
-
-<div align="center">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=yashtomarrr&show_icons=true&bg_color=0B0F19&title_color=22D3EE&icon_color=6366F1&text_color=CBD5E1&border_color=1E293B&border_radius=12&count_private=true" alt="GitHub Stats" />
-  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashtomarrr&layout=compact&bg_color=0B0F19&title_color=22D3EE&text_color=CBD5E1&border_color=1E293B&border_radius=12" alt="Top Languages" />
-</div>
-
-<br />
+<table>
+  <tr>
+    <td width="52%" align="center">
+      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=yashtomarrr&show_icons=true&bg_color=0B0F19&title_color=22D3EE&icon_color=6366F1&text_color=CBD5E1&border_color=1E293B&border_radius=12&count_private=true" alt="GitHub Stats" />
+    </td>
+    <td width="48%" align="center">
+      <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashtomarrr&layout=compact&bg_color=0B0F19&title_color=22D3EE&text_color=CBD5E1&border_color=1E293B&border_radius=12" alt="Top Languages" />
+    </td>
+  </tr>
+</table>
 
 <div align="center">
   <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=yashtomarrr&background=0B0F19&border=1E293B&border_radius=12&ring=22D3EE&fire=F59E0B&currStreakLabel=22D3EE&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B" alt="GitHub Streak" />
